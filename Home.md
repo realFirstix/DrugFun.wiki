@@ -24,3 +24,6 @@ Right click the cauldron to obtain phosphorus.
 
 water bucket is HCl, red dye is phosphorus, purple dye is iodine, blue dye is Ephedrine.
 ![Meth](https://i.imgur.com/GYTI2ZR.png)
+
+Golden hoe = Syringe
+![](https://i.postimg.cc/1z0dxvGN/update2.png)
