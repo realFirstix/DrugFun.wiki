@@ -27,3 +27,6 @@ water bucket is HCl, red dye is phosphorus, purple dye is iodine, blue dye is Ep
 
 Golden hoe = Syringe
 ![](https://i.postimg.cc/1z0dxvGN/update2.png)
+
+Shrooms crafting
+![](https://i.postimg.cc/fRBqYXKn/shroomscraft.png)
