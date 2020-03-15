@@ -30,3 +30,25 @@ Golden hoe = Syringe
 
 Shrooms crafting
 ![](https://i.postimg.cc/fRBqYXKn/shroomscraft.png)
+
+Product is safrole, ingredient is Sassafras bark, which is obtained from breaking sassafras tree wood.
+![](https://i.postimg.cc/nVXY5tDN/Making-Safrole.png)
+
+Product is methylamine chloride, no special ingredients needed.
+![](https://i.postimg.cc/dQgmcSR3/Making-Methyl-Aminechloride.png)
+
+Product is Ecstacy, sunflower is Safrole, gunpowder is Mercury (Obtained from mining stone at y <= 10)
+and glass bottle is methylamine chloride. iron is regular iron ingot.
+![](https://i.postimg.cc/F1tKCSLF/making-Ecstacy.png)
+
+Product is lysergic acid, ingredient is morning glory plant seeds. (obtained from harvesting morning glory plant).
+![](https://i.postimg.cc/brSJRgdF/lysergicacid.png)
+
+Product is chloroform, glass bottle is methylamine chloride, rest of ingredients are vanilla.
+![](https://i.postimg.cc/bvLsYdKL/chloroform.png)
+
+Product is ethanol, all ingredients are vanilla.
+![](https://i.postimg.cc/vBNT9k8V/ethanol.png)
+
+Product is LSD, ingredients are chloroform(paper), lysergic acid, and ethanol. 
+![](https://i.postimg.cc/XJJXr4WW/lsd.png)
