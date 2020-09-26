@@ -1,54 +1,28 @@
-White dye = cocaine, Brown dye = Coca leaf
-![Cocaine](https://i.imgur.com/dZbquFE.png)
+Cocaine:
 
-Pink dye = opium, lime dye = Opium poppy seed pods
-![Opium](https://i.imgur.com/uHxDZmF.png)
+* To obtain cocaine, you will first need coca leaves, and for coca leaves you will need a coca plant.
+* to get a coca plant, you can get it from the wild if this option is enabled in the config. if this is enabled
+then there is a chance it will drop from a tall grass block once a player has broken it, this chance is also configurable.
+Or you can only make it so coca plants are obtainable from the dark net only, do this by disabling wild drops.
+* After this, you are able to obtain coca leaves after the coca plant has finished growing, you can track its growth by right clicking it,
+upon doing this, you will receive a message telling you its growth in %.
+* Once it has finished growing (100%) , breaking it will give you Coca leaves, the amount of coca leaves that will drop can also be configured in the config.
+* Finally, craft cocaine. Use coca leaves for this, and the recipe is custom, and you can change it in the config, but the default recipe is this;
+{COCAINERECIPE}
 
-Pink dye = opium, light gray dye = Morphine
-![Morphine](https://i.imgur.com/yvmpSnK.png)
+Marijuana:
+* Obtaining marijuana is the same as obtaining coca leaves. But this time the block is a fern block rather than a tall grass block. Enabling wild drops means you are able to get marijuana plants from vanilla fern blocks.
+* To use marijuana, you will need to first craft a Bong, whose recipe you can also customize, but the default recipe is this;
+(BONGRECIPE)
+After you have a bong, open your inventory, make sure you have marijuana on your cursor, and click on a bong item in your inventory to use the marijuana from your cursor to place it in the bong. This will give you a full bong item.
+To use the bong, you must have atleast 1x torch in your inventory, after this, simply shift+right click to use the bong.
 
-light gray dye = morphine, gray dye = heroin
-![Heroin](https://i.imgur.com/8MNZ3PZ.png)
+Heroin:
+* For heroin you will need opium, which is obtained by smelting opium poppy seed pods, which are obtained from harvesting opium poppies.
+* obtain opium poppies the same way was obtaining coca plants and marijuana plants. Except this time the block is a poppy.
+* cooking time of opium poppy seed pods can be customized in the config to meet your needs.
+* After smelting opium poppy seed pods, you will obtain an amount of opium ( which can also be customized in the config), then simply craft
+Heroin from opium. This recipe is also customizable, but here is the default one;
+(HEROINRECIPE)
 
-green dye = marijuana, stick = blunt
-![Mari](https://i.imgur.com/VtrW3Jt.png)
 
-No special items needed.
-![Hcl](https://i.imgur.com/2qlxsf7.png)
-
-No special items needed.
-![Iodine](https://i.imgur.com/8dEyw1A.png)
-
-Right click the cauldron to obtain phosphorus.
-![Phosphorus](https://i.imgur.com/MOIFsu5.png)
-
-water bucket is HCl, red dye is phosphorus, purple dye is iodine, blue dye is Ephedrine.
-![Meth](https://i.imgur.com/GYTI2ZR.png)
-
-Golden hoe = Syringe
-![](https://i.postimg.cc/1z0dxvGN/update2.png)
-
-Shrooms crafting
-![](https://i.postimg.cc/fRBqYXKn/shroomscraft.png)
-
-Product is safrole, ingredient is Sassafras bark, which is obtained from breaking sassafras tree wood.
-![](https://i.postimg.cc/nVXY5tDN/Making-Safrole.png)
-
-Product is methylamine chloride, no special ingredients needed.
-![](https://i.postimg.cc/dQgmcSR3/Making-Methyl-Aminechloride.png)
-
-Product is Ecstacy, sunflower is Safrole, gunpowder is Mercury (Obtained from mining stone at y <= 10)
-and glass bottle is methylamine chloride. iron is regular iron ingot.
-![](https://i.postimg.cc/F1tKCSLF/making-Ecstacy.png)
-
-Product is lysergic acid, ingredient is morning glory plant seeds. (obtained from harvesting morning glory plant).
-![](https://i.postimg.cc/brSJRgdF/lysergicacid.png)
-
-Product is chloroform, glass bottle is methylamine chloride, rest of ingredients are vanilla.
-![](https://i.postimg.cc/bvLsYdKL/chloroform.png)
-
-Product is ethanol, all ingredients are vanilla.
-![](https://i.postimg.cc/vBNT9k8V/ethanol.png)
-
-Product is LSD, ingredients are chloroform(paper), lysergic acid, and ethanol. 
-![](https://i.postimg.cc/XJJXr4WW/lsd.png)
