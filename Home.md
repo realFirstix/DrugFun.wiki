@@ -33,7 +33,7 @@ COMPUTER:
 * To use the Silk road drug shop, it is Left click to buy 1x of an item, Left click + shift to buy max amount you can afford of an item,
 right click to sell 1x of an item, right click + shift to sell all items of that type.
 * disable an item from being sold/bought by setting its price to 0.
-* to use the currency converter, simply use the menu to alter the amount you wish to exchange, and then click on an economy plugin in the menu to convert either from that currency to BTC, or from BTC to that currency. 
+* to use the currency converter, simply use the menu to alter the amount you wish to exchange, and then click on an economy plugin in the menu to convert either from that currency to BTC, or from BTC to that currency. Right click to convert BTC to the plugins economy, and left click to convert plugins economy to BTC
 * currently the only economy plugin compatible is Vault, but please suggest other economy plugins that you would like to see.
 
 
