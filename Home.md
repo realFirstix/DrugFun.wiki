@@ -36,5 +36,18 @@ right click to sell 1x of an item, right click + shift to sell all items of that
 * to use the currency converter, simply use the menu to alter the amount you wish to exchange, and then click on an economy plugin in the menu to convert either from that currency to BTC, or from BTC to that currency. Right click to convert BTC to the plugins economy, and left click to convert plugins economy to BTC
 * currently the only economy plugin compatible is Vault, but please suggest other economy plugins that you would like to see.
 
+Item names allowed in the /give [player] [itemname] [amt] command
+* COCALEAF
+* COCAPLANT
+* COCAINE
+* COMPUTER
+* MARIJUANA
+* MARIJUANAPLANT
+* BONG
+* BONGFULL
+* HEROIN
+* OPIUM
+* OPIUMPOPPY
+* OPIUMPOPPYSEEDPOD
 
 
